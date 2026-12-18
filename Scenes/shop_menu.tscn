@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://di3wgcs1aleqy"]
+[gd_scene format=3 uid="uid://b4c8t25ssf4fd"]
 
-[ext_resource type="Script" uid="uid://snxg5wsdie00" path="res://Scripts/front_end/back.gd" id="1_xysl7"]
+[ext_resource type="Script" uid="uid://snxg5wsdie00" path="res://Scripts/front_end/buttons/back.gd" id="1_xysl7"]
 
 [node name="shop_menu" type="Node2D" unique_id=984784417]
 

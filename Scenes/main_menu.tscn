@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cmsha1ratyv0q"]
 
-[ext_resource type="Script" uid="uid://b8dfqwi7tw761" path="res://Scripts/front_end/play.gd" id="1_1ehe0"]
+[ext_resource type="Script" uid="uid://b8dfqwi7tw761" path="res://Scripts/front_end/buttons/play.gd" id="1_1ehe0"]
 [ext_resource type="Script" uid="uid://co0t2v036fvx7" path="res://Scripts/Backend/Quit.cs" id="2_ce3w2"]
 [ext_resource type="FontFile" uid="uid://dvxde87fjkrad" path="res://Assets/LatinCondensed.ttf" id="3_n45e2"]
 

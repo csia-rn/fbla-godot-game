@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://0gt5e73irub1"]
 
-[ext_resource type="Script" uid="uid://bon4cabp57que" path="res://Scripts/front_end/training.gd" id="1_3cwri"]
-[ext_resource type="Script" uid="uid://tnh5oeawx0v8" path="res://Scripts/front_end/upgrade.gd" id="2_p4frh"]
-[ext_resource type="Script" uid="uid://biwb4f3v0ya76" path="res://Scripts/front_end/shop.gd" id="3_sfxjf"]
-[ext_resource type="Script" uid="uid://dnc4sjygft2jm" path="res://Scripts/front_end/match.gd" id="4_dpvao"]
+[ext_resource type="Script" uid="uid://bon4cabp57que" path="res://Scripts/front_end/buttons/training.gd" id="1_3cwri"]
+[ext_resource type="Script" uid="uid://tnh5oeawx0v8" path="res://Scripts/front_end/buttons/upgrade.gd" id="2_p4frh"]
+[ext_resource type="Script" uid="uid://biwb4f3v0ya76" path="res://Scripts/front_end/buttons/shop.gd" id="3_sfxjf"]
+[ext_resource type="Script" uid="uid://dnc4sjygft2jm" path="res://Scripts/front_end/buttons/match.gd" id="4_dpvao"]
 
 [node name="Control" type="Control" unique_id=417365266]
 layout_mode = 3
@@ -41,6 +41,10 @@ script = ExtResource("3_sfxjf")
 layout_mode = 2
 text = "Next match"
 script = ExtResource("4_dpvao")
+
+[node name="Slappers" type="Button" parent="BoxContainer" unique_id=528979723]
+layout_mode = 2
+text = "Slappers"
 
 [connection signal="pressed" from="BoxContainer/Training" to="BoxContainer/Training" method="_on_pressed"]
 [connection signal="pressed" from="BoxContainer/Upgrade" to="BoxContainer/Upgrade" method="_on_pressed"]
