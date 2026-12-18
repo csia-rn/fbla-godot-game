@@ -16,7 +16,11 @@ grow_vertical = 2
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=742603307]
 layout_mode = 0
+<<<<<<< Updated upstream
 offset_right = 1980.0
+=======
+offset_right = 1920.0
+>>>>>>> Stashed changes
 offset_bottom = 1080.0
 color = Color(0, 0, 0, 1)
 
