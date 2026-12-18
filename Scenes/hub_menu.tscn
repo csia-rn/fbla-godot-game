@@ -45,3 +45,4 @@ script = ExtResource("4_dpvao")
 [connection signal="pressed" from="BoxContainer/Training" to="BoxContainer/Training" method="_on_pressed"]
 [connection signal="pressed" from="BoxContainer/Upgrade" to="BoxContainer/Upgrade" method="_on_pressed"]
 [connection signal="pressed" from="BoxContainer/Shop" to="BoxContainer/Shop" method="_on_pressed"]
+[connection signal="pressed" from="BoxContainer/Match" to="BoxContainer/Match" method="_on_pressed"]
