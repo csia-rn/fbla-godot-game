@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bkvi4ss4aw78v"]
+
+[ext_resource type="Texture2D" uid="uid://c2q1br30fr2eo" path="res://Assets/Old_Lady_4_Game_cropped.png" id="1_reha6"]
+
+[node name="Grandma" type="Node2D" unique_id=1968986493]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=769822134]
+texture = ExtResource("1_reha6")

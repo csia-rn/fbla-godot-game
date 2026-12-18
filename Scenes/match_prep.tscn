@@ -1,3 +1,15 @@
-[gd_scene format=3 uid="uid://cgrkv7buxme3q"]
+[gd_scene format=3 uid="uid://b8qfumdvgwm40"]
+
+[ext_resource type="Texture2D" uid="uid://cxtrfp2ujv7ss" path="res://Assets/front_facing_businessman_soyjak.png" id="1_e4h6q"]
+[ext_resource type="Texture2D" uid="uid://c2q1br30fr2eo" path="res://Assets/Old_Lady_4_Game_cropped.png" id="1_pl1y6"]
 
 [node name="match_prep" type="Node2D" unique_id=1879446485]
+
+[node name="ItemList" type="ItemList" parent="." unique_id=1505632172]
+offset_right = 648.0
+offset_bottom = 1080.0
+item_count = 2
+item_0/text = "Grandma"
+item_0/icon = ExtResource("1_pl1y6")
+item_1/text = "Man"
+item_1/icon = ExtResource("1_e4h6q")
